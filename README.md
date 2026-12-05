@@ -117,10 +117,9 @@ Silakan lengkapi identitas berikut sebelum dikumpulkan:
 
 - Nama: Annisa Yulianti
 - NIM: 251160301
-- Program Studi: Keamanan Teknologi Informasi
+- Program Studi: Pemograman Beriorientasi Objek
 - Perguruan Tinggi: STMIK Mardira Indonesia
-- Mata Kuliah: [Isi nama mata kuliah]
-- Dosen Pengampu: [Isi nama dosen]
+- Dosen Pengampu: Ahfi Fauka Prananta
 
 ---
 Project CRUD OOP PHP - Sistem Manajemen Data Mahasiswa.
