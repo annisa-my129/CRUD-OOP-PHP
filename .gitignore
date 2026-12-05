@@ -1,0 +1,4 @@
+/vendor/
+/data/*.json
+!.gitkeep
+.DS_Store
